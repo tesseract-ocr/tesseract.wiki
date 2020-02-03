@@ -1,7 +1,11 @@
-Here you can find an example of a simple user application that uses tesseract.
+We've Moved!
+------------
 
-Using SW
-https://github.com/egorpugin/examples/tree/master/tesseract/sw
+**These wiki pages are no longer maintained.** 
 
-Using CPPAN (deprecated)
-https://github.com/cppan/tesseract_example
+All pages were moved to [tesseract-ocr/tessdoc](https://github.com/tesseract-ocr/tessdoc).
+
+The latest documentation is available at https://tesseract-ocr.github.io/.
+
+**Please find this page in its new home: https://tesseract-ocr.github.io/tessdoc/User-App-Example**
+

@@ -1,1 +1,11 @@
-This is a place holder for the testing.  (Should at least mention [unit test builds](Compiling-%E2%80%93-GitInstallation#unit-test-builds) ...)
+We've Moved!
+------------
+
+**These wiki pages are no longer maintained.** 
+
+All pages were moved to [tesseract-ocr/tessdoc](https://github.com/tesseract-ocr/tessdoc).
+
+The latest documentation is available at https://tesseract-ocr.github.io/.
+
+**Please find this page in its new home: https://tesseract-ocr.github.io/tessdoc/TestingTesseract**
+
