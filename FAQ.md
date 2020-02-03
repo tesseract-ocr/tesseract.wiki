@@ -9,6 +9,34 @@ If you think you found a bug in Tesseract, please search existing [issues](https
 
 Read the [CONTRIBUTING](https://github.com/tesseract-ocr/tesseract/blob/master/CONTRIBUTING.md) guide before you report an issue in GitHub or ask a question in the forum.
 ***
+- [Tesseract 4.0.0](#tesseract-400)
+  * [How do I get Tesseract?](#how-do-i-get-tesseract-)
+    + [Which language models are available for Tesseract?](#which-language-models-are-available-for-tesseract-)
+    + [Where are the language models (traineddata files) for Tesseract installed?](#where-are-the-language-models--traineddata-files--for-tesseract-installed-)
+    + [What output formats can Tesseract produce?](#what-output-formats-can-tesseract-produce-)
+    + [What page separators are used in txt output by Tesseract 4.0.0?](#what-page-separators-are-used-in-txt-output-by-tesseract-400-)
+  * [Running Tesseract](#running-tesseract)
+    + [How do I run Tesseract 4.0.0 from the command line?](#how-do-i-run-tesseract-400-from-the-command-line-)
+    + [How to process multiple images in a single run?](#how-to-process-multiple-images-in-a-single-run-)
+    + [How to OCR single page of a multi-page tiff?](#how-to-ocr-single-page-of-a-multi-page-tiff-)
+    + [How to OCR streaming images to pdf using Tesseract?](#how-to-ocr-streaming-images-to-pdf-using-tesseract-)
+    + [How can I make the error messages go to tesseract.log instead of stderr?](#how-can-i-make-the-error-messages-go-to-tesseractlog-instead-of-stderr-)
+    + [How can I suppress tesseract info line?](#how-can-i-suppress-tesseract-info-line-)
+    + [How do I use Tesseract 4.0.0 using the API?](#how-do-i-use-tesseract-400-using-the-api-)
+    + [There are inconsistent results from tesseract when the same TessBaseAPI object is used for decoding multiple images.](#there-are-inconsistent-results-from-tesseract-when-the-same-tessbaseapi-object-is-used-for-decoding-multiple-images)
+    + [How can I try the next version?](#how-can-i-try-the-next-version-)
+    + [How do I compare different versions of Tesseract](#how-do-i-compare-different-versions-of-tesseract)
+  * [Training](#training)
+    + [How do I train Tesseract 4.0.0 LSTM Engine?](#how-do-i-train-tesseract-400-lstm-engine-)
+  * [pdf](#pdf)
+    + [How do I produce searchable PDF output?](#how-do-i-produce-searchable-pdf-output-)
+    + [The searchable PDF seems to contain only spaces or spaces between the letters of words.](#the-searchable-pdf-seems-to-contain-only-spaces-or-spaces-between-the-letters-of-words)
+    + [How do I integrate original image file and detected text into PDF?](#how-do-i-integrate-original-image-file-and-detected-text-into-pdf-)
+  * [Miscellaneous](#miscellaneous)
+    + [Can I use Tesseract for handwriting recognition?](#can-i-use-tesseract-for-handwriting-recognition-)
+    + [Can I use tesseract for barcode recognition?](#can-i-use-tesseract-for-barcode-recognition-)
+    + [Where is the documentation?](#where-is-the-documentation-)
+    + [My question isn’t in here!](#my-question-isn-t-in-here-)
 
 # Tesseract 4.0.0
 
