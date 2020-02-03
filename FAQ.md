@@ -2,12 +2,6 @@
 This is a collection of frequently asked questions and the answers, or pointers to them for **Tesseract 4**. [Common errors and information for their resolution](https://github.com/tesseract-ocr/tesseract/wiki/4.0x-Common-Errors-and-Resolutions) is given on a [separate wiki page](https://github.com/tesseract-ocr/tesseract/wiki/4.0x-Common-Errors-and-Resolutions).
 
 For the older version of the FAQ pertaining to Tesseract 2.0x, 3.0x and 4.00.00alpha, please see [FAQ Old](FAQ-Old).
-
-If you have a question which is not answered by the FAQ, Wiki pages and Issues, please search in the [users mailing-list/forum](https://groups.google.com/d/forum/tesseract-ocr) before posting it there.
-
-If you think you found a bug in Tesseract, please search existing [issues](https://github.com/tesseract-ocr/tesseract/issues). If you find an existing similar issue, please add to it, otherwise create a [new issue](https://github.com/tesseract-ocr/tesseract/issues/new).
-
-Read the [CONTRIBUTING](https://github.com/tesseract-ocr/tesseract/blob/master/CONTRIBUTING.md) guide before you report an issue in GitHub or ask a question in the forum.
 ***
 - [Tesseract 4.0.0](#tesseract-400)
   * [How do I get Tesseract?](#how-do-i-get-tesseract-)
@@ -224,3 +218,11 @@ You’re looking at it. If things aren’t clear, search on the [Tesseract Googl
 ### My question isn’t in here!
 
 Try searching the forum: <http://groups.google.com/group/tesseract-ocr> as well as open and closed issues on GitHub: <https://github.com/tesseract-ocr/tesseract/issues>, as your question may have come up before even if it is not listed here.
+
+***
+If you have a question which is not answered by the FAQ, Wiki pages and Issues, please search in the [users mailing-list/forum](https://groups.google.com/d/forum/tesseract-ocr) before posting it there.
+
+If you think you found a bug in Tesseract, please search existing [issues](https://github.com/tesseract-ocr/tesseract/issues). If you find an existing similar issue, please add to it, otherwise create a [new issue](https://github.com/tesseract-ocr/tesseract/issues/new).
+
+Read the [CONTRIBUTING](https://github.com/tesseract-ocr/tesseract/blob/master/CONTRIBUTING.md) guide before you report an issue in GitHub or ask a question in the forum.
+***
