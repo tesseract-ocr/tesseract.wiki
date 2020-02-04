@@ -7,5 +7,5 @@ All pages were moved to [tesseract-ocr/tessdoc](https://github.com/tesseract-ocr
 
 The latest documentation is available at https://tesseract-ocr.github.io/.
 
-Please find README at **[README.md](../../blob/master/README.md)**
+Please find README at **[README.md](../blob/master/README.md)**
 
