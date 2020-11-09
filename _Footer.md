@@ -1,1 +1,0 @@
-Old wiki - no longer maintained. The pages were [moved](https://github.com/tesseract-ocr/tessdoc), see the [new documentation](https://tesseract-ocr.github.io/).
